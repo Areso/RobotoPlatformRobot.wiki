@@ -1,8 +1,34 @@
-Pos / Name / Price
-Electronics
-1. Arduino Uno R3 - $6
-2. Raspberry Pi 3 model b - $38 
-3. Breadboard - $2
+Bill of Materials
+<table>
+  <tr>
+    <th>Pos</th><th>Name</th><th>Price</th>
+  </tr>
+  <tr>  
+    <td>1</td><td>Arduino Uno R3</td><td>$6</td>
+  </tr>
+  <tr>
+    <td>2</td><td>Raspberry Pi 3 model b</td><td>$38</td>
+  </tr>
+  <tr>
+    <td>3</td><td>Breadboard</td><td>$2</td>
+  </tr>
+  <tr>
+    <td></td><td></td><td></td>
+  </tr>
+  <tr>
+    <td></td><td></td><td></td>
+  </tr>
+  <tr>
+    <td></td><td></td><td></td>
+  </tr>
+  <tr>
+    <td></td><td></td><td></td>
+  </tr>
+  <tr>
+    <td></td><td></td><td></td>
+  </tr>
+<table>
+
 4. Jumpers (male-male, male-female) - $2
 5. <span style="color:red">Webcam, model TBA- TBA</span>
 6. Powerbank, model TBA - TBA
