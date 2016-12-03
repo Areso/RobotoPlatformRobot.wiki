@@ -13,7 +13,7 @@ Electronics
 
 Mechanics and so on
 1. Plexiglass 20x20 cm, $2
-2. 1 cap from bottled water, $1
+2. <font color="red">1 cap from bottled water, $1</font>
 3. 1 insulating tape, 1$ 
-4. 
+4.  <span style="color:#009000"> TEXT </span>
 
