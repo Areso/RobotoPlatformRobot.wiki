@@ -3,6 +3,9 @@ Bill of Materials
   <tr>
     <th>Pos</th><th>Name</th><th>Price</th>
   </tr>
+  <tr>
+    <th colspan="3" >Electronics</th>
+  </tr>
   <tr>  
     <td>1</td><td>Arduino Uno R3</td><td>$6</td>
   </tr>
@@ -13,33 +16,45 @@ Bill of Materials
     <td>3</td><td>Breadboard</td><td>$2</td>
   </tr>
   <tr>
-    <td></td><td></td><td></td>
+    <td>4</td><td>Jumpers (male-male, male-female)</td><td>$2</td>
   </tr>
   <tr>
-    <td></td><td></td><td></td>
+    <td>5</td><td>Webcam, model TBA</td><td>TBA</td>
   </tr>
   <tr>
-    <td></td><td></td><td></td>
+    <td>6</td><td>Powerbank, model TBA</td><td>TBA</td>
   </tr>
   <tr>
-    <td></td><td></td><td></td>
+    <td>7</td><td>Wireless Charger, TBA</td><td>TBA</td>
   </tr>
   <tr>
+    <td>8</td><td>Servos, TowerPro SG90, 3 pieces</td><td>$3</td>
+  </tr>
+  <tr>
+    <td>9</td><td>Brushed DC Motor, noname</td><td>$1</td>
+  </tr>
+  <!--<tr>
     <td></td><td></td><td></td>
+  </tr>-->
+  <tr>
+    <td></td><td>Subtotal</td><td>$52</td>
+  </tr>
+  <tr>
+    <th colspan="3" >Mechanics</th>
+  </tr>
+  <tr>
+    <td>1</td><td>Plexiglass 20x20 cm</td><td>$2</td>
+  </tr>
+  <tr>
+    <td>2</td><td>1 cap from bottled water</td><td>$1</td>
+  </tr>
+  <tr>
+    <td>3</td><td>1 insulating tape</td><td>$1</td>
+  </tr>
+  <!--<tr>
+    <td></td><td></td><td></td>
+  </tr>-->
+  <tr>
+    <td></td><td>Subtotal</td><td>$4</td>
   </tr>
 <table>
-
-4. Jumpers (male-male, male-female) - $2
-5. <span style="color:red">Webcam, model TBA- TBA</span>
-6. Powerbank, model TBA - TBA
-7. Wireless Charger, TBA - TBA
-8. Servos, TowerPro SG90, 3 pieces - $3
-9. Brushed DC Motor, noname - $1 
-10. Something else? 
-
-Mechanics and so on
-1. Plexiglass 20x20 cm, $2
-2. <font color="red">1 cap from bottled water, $1</font>
-3. 1 insulating tape, 1$ 
-4.  <span style="color:#ff0000"> TEXT </span>
-
