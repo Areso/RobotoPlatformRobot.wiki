@@ -10,3 +10,7 @@ then you can just go to ClipBuket site and download it.
 Watch this installation guide http://tune.pk/video/6280844/clipbucket-setup-guide
 
 https://ru.ivideon.com/ivideon-server-linux/
+
+Motion, ffmpeg, and mjpeg-streamer
+
+red5
