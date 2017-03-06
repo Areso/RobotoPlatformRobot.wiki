@@ -13,7 +13,7 @@ Bill of Materials
     <td>2</td><td>Raspberry Pi 3 model b</td><td>$38</td>
   </tr>
   <tr>
-    <td>3</td><td>Breadboard</td><td>$2</td>
+    <td>3</td><td>Breadboard, 30x(5+5+2+2)</td><td>$2</td>
   </tr>
   <tr>
     <td>4</td><td>Jumpers (male-male, male-female)</td><td>$2</td>
