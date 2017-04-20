@@ -22,7 +22,7 @@ Bill of Materials
     <td>5</td><td>Webcam, model TBA</td><td>TBA</td>
   </tr>
   <tr>
-    <td>6</td><td>Xiaomi Power Bank, 16000 mAh, 5V*(2.1A+1.5A)</td><td>$30</td>
+    <td>6</td><td>Xiaomi Power Bank, 20000 mAh, 5V*(2.1A+1.5A)</td><td>$40</td>
   </tr>
   <tr>
     <td>7</td><td>Wireless Charger, TBA</td><td>TBA</td>
@@ -37,7 +37,7 @@ Bill of Materials
     <td></td><td></td><td></td>
   </tr>-->
   <tr>
-    <td></td><td>Subtotal</td><td>$82</td>
+    <td></td><td>Subtotal</td><td>$92</td>
   </tr>
   <tr>
     <th colspan="3" >Mechanics</th>
